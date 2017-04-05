@@ -1,4 +1,4 @@
-![](images/Home_screenshot.png)
+![](images/Home_screenshot.jpg)
 ## Project Description
 An application that helps Furcadia technicians test the integrity of the game server. It checks for availability of each heimdall, its connectivity to the rest of the system (horton/tribble) and how often it receives a user compared to the rest of them.
 

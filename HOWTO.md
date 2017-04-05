@@ -2,12 +2,12 @@
 When you open the program for the first time, most of the basic settings will be pre-filled in. However, you will not be able to perform a scan yet. To do that, the program must use at least one Furcadia character, so you will have to provide login information to it in the Settings first.
 
 ![Click Settings or press ALT+S](images/HOWTO_hc-first-time.jpg)
+
 Open the Settings window and add one or more characters to the list.
 
-{{
-Tip: For your convenience, when entering user info, you can use the **ENTER** key to switch
-     from field to field and submit the entry. Press **ESC** in order to cancel.
-}}
+> Tip: For your convenience, when entering user info, you can use the **ENTER** key to switch   
+>      from field to field and submit the entry. Press **ESC** in order to cancel.
+
 When you have at least one character in the list, press **OK** or **Save** to apply the settings. Then, you can start the scan by clicking the now available Scan button in the main window.
 
 

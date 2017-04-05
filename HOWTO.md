@@ -1,7 +1,7 @@
 # Using the Heimdall Tester for the first time
 When you open the program for the first time, most of the basic settings will be pre-filled in. However, you will not be able to perform a scan yet. To do that, the program must use at least one Furcadia character, so you will have to provide login information to it in the Settings first.
 
-![Click Settings or press ALT+S](HOWTO_hc-first-time.jpg)
+![Click Settings or press ALT+S](images/HOWTO_hc-first-time.jpg)
 Open the Settings window and add one or more characters to the list.
 
 {{
@@ -13,7 +13,7 @@ When you have at least one character in the list, press **OK** or **Save** to ap
 
 # Program Interface
 ## Main Window
-![](HOWTO_hc-scanning.png)
+![](images/HOWTO_hc-scanning.png)
 
 The main window consists of the following elements:
 * **Heimdall Status List** - shows availability status of the heimdalls during a scan and after it:
@@ -31,7 +31,7 @@ The main window consists of the following elements:
 * **Status Strip** - used to indicate when a scan is taking place and when the program is done and is ready for further instructions. 
 
 ## Settings Window
-![](HOWTO_hc-settings.jpg)
+![](images/HOWTO_hc-settings.jpg)
 
 The settings window consists of several areas of interest:
 * **Account Info Settings** - contains a list of Furcadia character names that the program will use to perform a scan, as well as two buttons to **Add** a new character and **Remove** a selected character from the list. Please note that in order for the program to work, at least one Furcadia character is needed! Also note that trying to add the same character twice will NOT make the tests go faster, but break the program! The program should not allow you to do this, but don't try to outsmart it.
@@ -41,7 +41,7 @@ The settings window consists of several areas of interest:
 **Note:** The program stores the login information as well, but to avoid unnecessary exposure of passwords in the registry, this data is stored in a scrambled form. This is NOT a good means of security, but it is better than keeping these passwords in plain text. Furcadia does it anyway.
 
 ## Diagnostics Window
-![](HOWTO_hc-diagnostics.jpg)
+![](images/HOWTO_hc-diagnostics.jpg)
 
 The diagnostics window exists in order to test the mechanism used to check heimdall status. From this window, you can connect a single instance of a heimdall check and see it in action, as well as the results it comes up with at the end of the test. This window is independent of the settings.
 
